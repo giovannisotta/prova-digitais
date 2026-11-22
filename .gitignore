@@ -13,3 +13,4 @@ simulation/
 
 # Declaracao de componente gerada pelo wizard
 *.cmp
+*.json

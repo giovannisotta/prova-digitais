@@ -19,7 +19,7 @@ architecture rtl of fa_5bit is
         );
     end component;
 
-    signal C : std_logic_vector(3 downto 1);
+    signal C : std_logic_vector(4 downto 1);
 begin
 
     FA0: full_adder port map (A(0), B(0), Ci,   S(0), C(1));

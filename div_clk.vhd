@@ -13,10 +13,10 @@ entity div_clk is
 end entity;
 
 architecture comportamento of div_clk is
-    constant LIM1 : integer := 80-1;	--100000000 - 1;
-    constant LIM2 : integer := 40-1;	--50000000  - 1;
-    constant LIM3 : integer := 20-1;	--25000000  - 1;
-    constant LIM4 : integer := 10-1; --12500000  - 1;
+    constant LIM1 : integer := 100000000 - 1;
+    constant LIM2 : integer := 50000000  - 1;
+    constant LIM3 : integer := 25000000  - 1;
+    constant LIM4 : integer := 12500000  - 1;
 
     signal cont1 : integer range 0 to LIM1 := 0;
     signal cont2 : integer range 0 to LIM2 := 0;
